@@ -1,4 +1,4 @@
-import { ArrowRight, Facebook, Instagram, MapPin, Sparkles, Star } from "lucide-react";
+import { ArrowRight, Facebook, Instagram, Sparkles, Star } from "lucide-react";
 import Image from "next/image";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { SITE_INFO } from "@/constants/site";
@@ -14,10 +14,7 @@ export function HeroSection() {
     <section className="relative overflow-hidden border-b border-primary/25 bg-background">
       <div className="site-container relative grid min-h-[680px] items-center gap-12 py-8 max-[359px]:pt-5 sm:py-12 md:py-16 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16 lg:py-14 xl:min-h-[740px]">
         <div className="relative z-10 pt-2 lg:pt-0">
-          <div className="inline-flex items-center gap-2 rounded-sm border border-primary/45 bg-surface px-4 py-2 text-xs font-semibold uppercase tracking-[0.17em] text-primary max-[359px]:px-3 max-[359px]:text-[10px] max-[359px]:tracking-[0.1em]">
-            <MapPin size={14} aria-hidden="true" /> {SITE_INFO.name} · Newark, DE
-          </div>
-          <h1 className="mt-5 max-w-2xl text-[2.8rem] font-semibold leading-[0.98] tracking-[-0.055em] text-ink max-[359px]:mt-4 max-[359px]:text-[2.35rem] sm:mt-7 sm:text-6xl lg:text-[4.2rem] xl:text-[4.8rem]">
+          <h1 className="max-w-2xl text-[2.8rem] font-semibold leading-[0.98] tracking-[-0.055em] text-ink max-[359px]:text-[2.35rem] sm:text-6xl lg:text-[4.2rem] xl:text-[4.8rem]">
             Nail Your Style
             <span className="mt-2 block font-normal italic text-primary">
               With Us.
