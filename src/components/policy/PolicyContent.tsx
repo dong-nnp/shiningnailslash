@@ -56,21 +56,18 @@ export function PolicyContent() {
           <aside className="sticky top-28 hidden border-t border-primary/40 lg:block">
             <p className="eyebrow border-b border-border py-5 text-primary">{POLICY_PAGE_COPY.navigationLabel}</p>
             <nav aria-label={`${POLICY_PAGE_COPY.navigationLabel} sidebar`}>
-              <ol className="divide-y divide-border">
-                {POLICY_SECTIONS.map((section, index) => (
+              <ul className="divide-y divide-border">
+                {POLICY_SECTIONS.map((section) => (
                   <li key={section.id}>
                     <a
                       href={`#${section.id}`}
-                      className="group flex min-h-12 items-center gap-3 py-3 text-sm font-medium text-muted transition hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                      className="flex min-h-12 items-center py-3 text-sm font-medium text-muted transition hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
                     >
-                      <span className="text-xs font-bold tabular-nums tracking-[0.12em] text-primary/60 group-hover:text-primary">
-                        {String(index + 1).padStart(2, "0")}
-                      </span>
                       {section.navLabel}
                     </a>
                   </li>
                 ))}
-              </ol>
+              </ul>
             </nav>
           </aside>
 
@@ -85,10 +82,7 @@ export function PolicyContent() {
                   className="scroll-mt-28 border-b border-border py-9 sm:py-11"
                   aria-labelledby={`${section.id}-title`}
                 >
-                  <div className="flex items-center justify-between gap-5">
-                    <span className="text-xs font-bold tracking-[0.18em] text-primary">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
+                  <div className="flex justify-end">
                     <span className="grid size-10 shrink-0 place-items-center rounded-full bg-accent-soft text-primary">
                       <Icon size={19} strokeWidth={1.7} aria-hidden="true" />
                     </span>
