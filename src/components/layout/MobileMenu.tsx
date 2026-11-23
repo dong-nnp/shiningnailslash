@@ -9,6 +9,8 @@ import { NAVIGATION } from "@/constants/site";
 import { SiteAddress } from "./SiteAddress";
 import { SiteLogo } from "./SiteLogo";
 
+const mobileNavigation = NAVIGATION.filter(({ href }) => href !== "/promotion");
+
 export function MobileMenu() {
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
@@ -82,7 +84,7 @@ export function MobileMenu() {
               <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain pb-[env(safe-area-inset-bottom)]">
                 <nav aria-label="Mobile navigation" className="site-container flex min-h-full flex-col py-6 sm:py-8">
                   <ul className="divide-y divide-border border-y border-border">
-                    {NAVIGATION.map((item, index) => {
+                    {mobileNavigation.map((item, index) => {
                       const active = pathname === item.href;
                       return (
                         <li key={item.href}>
